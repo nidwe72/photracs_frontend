@@ -11,6 +11,6 @@ build/
 # Local link to the framework library (version rule ED): never committed,
 # written by tools/prepare-build.sh when ../cyrodracs_frontend exists.
 pubspec_overrides.yaml
-# Derived from the library's lock before every pub get (prepare-build.sh);
-# with the override it records a path source, so it is never committed.
-pubspec.lock
+# pubspec.lock IS committed (decision DP = A): resolved against the release
+# tag, so a fresh clone builds the tested versions. Local builds with the
+# override rewrite it; tools/prepare-build.sh --restore puts it back.

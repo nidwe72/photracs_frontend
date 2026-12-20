@@ -16,7 +16,12 @@ this repo holds only `lib/main.dart` (`runCyrodracsApp(fallbackName: 'photracs')
   library's working copy without network. `tools/prepare-build.sh` writes it
   when it is missing and the library folder exists, copies the library's
   committed `pubspec.lock` (same package versions as the library's tests) and
-  runs `flutter pub get`. `pubspec.lock` is ignored too.
+  runs `flutter pub get`.
+- `pubspec.lock` is **committed**, resolved against the release tag: a fresh
+  clone builds with a plain `flutter pub get` and gets the tested versions.
+  The override build rewrites it; `tools/prepare-build.sh --restore` (called
+  after every build by the scripts below) puts the committed one back.
+  After moving to a new library tag, `tools/update-lock.sh` regenerates it.
 
 ## Running
 
