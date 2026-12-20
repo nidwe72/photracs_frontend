@@ -22,6 +22,9 @@ this repo holds only `lib/main.dart` (`runCyrodracsApp(fallbackName: 'photracs')
   The override build rewrites it; `tools/prepare-build.sh --restore` (called
   after every build by the scripts below) puts the committed one back.
   After moving to a new library tag, `tools/update-lock.sh` regenerates it.
+- The tag is the **framework version**: the backend `../photracs/pom.xml`
+  names the same `vX.Y.Z` of the framework backend (the gate checks that).
+  How-to "Release a framework version" in `cyrodracs_docs`.
 
 ## Running
 
