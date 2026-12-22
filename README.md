@@ -9,7 +9,7 @@ this repo holds only `lib/main.dart` (`runCyrodracsApp(fallbackName: 'photracs')
 ## How the app gets the library
 
 - `pubspec.yaml` names a **release tag** of the library
-  (`git: url: …/cyrodracs_frontend.git, ref: v0.1.0`). A clone builds on that
+  (`git: url: …/cyrodracs_frontend.git, ref: v0.2.0`). A clone builds on that
   released version.
 - For local work an ignored `pubspec_overrides.yaml` points the dependency
   to the sibling folder `../cyrodracs_frontend`, so the app builds on the
