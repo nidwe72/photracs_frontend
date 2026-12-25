@@ -85,11 +85,11 @@ packages:
     dependency: "direct main"
     description:
       path: "."
-      ref: "v0.4.0"
-      resolved-ref: f20f5cd8293a7ae20f4188b416f1d8d3e8254688
+      ref: "v0.5.0"
+      resolved-ref: "59aca7400eebe65889fa784d1de59188fee84fe5"
       url: "https://github.com/nidwe72/cyrodracs_frontend.git"
     source: git
-    version: "0.4.0"
+    version: "0.5.0"
   date_picker_plus:
     dependency: transitive
     description:
